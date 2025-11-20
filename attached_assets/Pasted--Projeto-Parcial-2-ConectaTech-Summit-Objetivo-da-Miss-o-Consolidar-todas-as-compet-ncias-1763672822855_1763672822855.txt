@@ -1,0 +1,29 @@
+🧩 Projeto Parcial 2 – ConectaTech Summit
+
+🎯 Objetivo da Missão
+Consolidar todas as competências técnicas e de gestão adquiridas para construir o MVP da "ConectaTech Summit". Esta é uma plataforma digital que permite a utilizadores registarem-se em eventos (conferências, workshops), gerirem as suas inscrições e participarem em sessões, simulando um negócio digital real do setor de eventos (Event Tech).
+
+
+🧠 Competências Desenvolvidas
+Arquitetura de sistemas web Full Stack (integração Frontend-Backend).
+Gestão ágil de projeto ponta-a-ponta (do backlog ao deploy).
+Implementação de autenticação de utilizadores e proteção de rotas (servidor e cliente).
+Modelagem de dados relacional (utilizadores, eventos, inscrições).
+Resolução de problemas complexos de integração e implantação (CORS, variáveis de ambiente).
+
+
+
+📌 Requisitos do Projeto
+Criar um Product Backlog detalhado com as histórias de utilizador (Ex: "Como visitante, quero ver a lista de eventos disponíveis", "Como utilizador, quero poder registar-me num evento", "Como utilizador, quero ver os eventos em que estou inscrito").
+Planear e executar o desenvolvimento usando um Kanban detalhado.
+Uma API RESTful com autenticação JWT (POST /utilizadores/registo, POST /utilizadores/login).
+CRUD de Eventos (Admin): Endpoints para criar, ler, atualizar e apagar eventos (protegido, mas pode ser simulado via Postman se a área de admin não for o foco do FE).
+CRUD de Inscrições (Utilizador): Endpoints que permitam a um utilizador autenticado:
+POST /eventos/:id/inscrever (criar uma inscrição).
+GET /utilizador/inscricoes (ver as suas inscrições).
+DELETE /inscricoes/:id (cancelar uma inscrição).
+Uma SPA (React/Vue) com rotas públicas (Login, Registo, Lista de Eventos) e privadas (Dashboard "Meus Eventos").
+A página "Lista de Eventos" (pública) consome o GET /eventos.
+A página "Meus Eventos" (privada) consome o GET /utilizador/inscricoes e só é acessível após login.
+Implementar botões na lista de eventos que chamam o endpoint POST /eventos/:id/inscrever.
+A aplicação final deve estar 100% funcional no ambiente de produção.
